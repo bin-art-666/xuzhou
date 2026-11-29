@@ -1,0 +1,6 @@
+.idea/
+.slidep/
+__pycache__/
+*.py[cod]
+.venv/
+~$*
